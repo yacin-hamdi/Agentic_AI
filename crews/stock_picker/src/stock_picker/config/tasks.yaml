@@ -13,7 +13,7 @@ research_trending_companies:
     A report containing detailed analysis of each company.
   agent: financial_researcher
   context:
-    -find_trending_companies
+    - find_trending_companies
   output_file: output/research_report.json
 
 pick_best_company:
@@ -25,5 +25,5 @@ pick_best_company:
     The chosen company and why it was chosen; the companies that were not selected and why there were not selected.
   agent: stock_picker
   context:
-    -research_trending_companies
+    - research_trending_companies
   output_file: output/decision.md
