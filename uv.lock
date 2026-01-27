@@ -9,7 +9,9 @@ resolution-markers = [
 [manifest]
 members = [
     "agents",
+    "coder",
     "debate",
+    "engineering-team",
     "financial-researcher",
     "stock-picker",
 ]
@@ -678,6 +680,17 @@ wheels = [
 ]
 
 [[package]]
+name = "coder"
+version = "0.1.0"
+source = { editable = "crews/coder" }
+dependencies = [
+    { name = "crewai", extra = ["tools"] },
+]
+
+[package.metadata]
+requires-dist = [{ name = "crewai", extras = ["tools"], specifier = "==1.6.1" }]
+
+[[package]]
 name = "colorama"
 version = "0.4.6"
 source = { registry = "https://pypi.org/simple" }
@@ -960,6 +973,17 @@ sdist = { url = "https://files.pythonhosted.org/packages/f5/22/900cb125c76b7aaa4
 wheels = [
     { url = "https://files.pythonhosted.org/packages/de/15/545e2b6cf2e3be84bc1ed85613edd75b8aea69807a71c26f4ca6a9258e82/email_validator-2.3.0-py3-none-any.whl", hash = "sha256:80f13f623413e6b197ae73bb10bf4eb0908faf509ad8362c5edeb0be7fd450b4", size = 35604, upload-time = "2025-08-26T13:09:05.858Z" },
 ]
+
+[[package]]
+name = "engineering-team"
+version = "0.1.0"
+source = { editable = "crews/engineering_team" }
+dependencies = [
+    { name = "crewai", extra = ["tools"] },
+]
+
+[package.metadata]
+requires-dist = [{ name = "crewai", extras = ["tools"], specifier = "==1.6.1" }]
 
 [[package]]
 name = "et-xmlfile"
