@@ -10,7 +10,7 @@ import os
 
 load_dotenv(override=True)
 
-nvidia_api_key = os.environ['NVIDIA_API_KEY']
+nvidia_api_key = os.environ['NVIDIA_NIM_API_KEY']
 DB_NAME = str(Path(__file__).parent.parent / "vector_db")
 RETRIEVAL_K = 5
 

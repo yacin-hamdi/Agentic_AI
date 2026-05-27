@@ -16,7 +16,7 @@ KNOWLEDGE_BASE = str(Path(__file__).parent.parent / "knowledge")
 
 embeddings = NVIDIAEmbeddings(
   model="nvidia/llama-nemotron-embed-1b-v2", 
-  api_key=os.environ['NVIDIA_API_KEY'], 
+  api_key=os.environ['NVIDIA_NIM_API_KEY'], 
   truncate="NONE", 
   )
 
@@ -40,7 +40,7 @@ def fetch_documents():
 
 def create_chunks(documents):
     print("creating chunks...")
-    text_splitter = RecursiveCharacterTextSplitter(chunk_size=1000, chunk_overlap=200)
+    text_splitter = RecursiveCharacterTextSplitter(chunk_size=2000, chunk_overlap=200)
     chunks = text_splitter.split_documents(documents)
     print(f"Created {len(chunks)} chunks")
     return chunks
