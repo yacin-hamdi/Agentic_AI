@@ -7,6 +7,8 @@ from itertools import accumulate
 import math
 from tqdm.notebook import tqdm
 from concurrent.futures import ThreadPoolExecutor
+import plotly.io as pio
+pio.renderers.default = "vscode"
 
 GREEN = "\033[92m"
 YELLOW = "\033[93m"
@@ -116,7 +118,7 @@ class Tester:
         fig.update_xaxes(range=[0, max_val])
         fig.update_yaxes(range=[0, max_val])
         fig.update_layout(showlegend=False)
-        fig.show()
+        fig.show(renderer="vscode")
 
     def error_trend_chart(self):
         n = len(self.errors)
@@ -190,7 +192,7 @@ class Tester:
             showlegend=False,
         )
 
-        fig.show()
+        fig.show(renderer="vscode")
 
     def report(self):
         average_error = sum(self.errors) / self.size
